@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>أهرامات الجيزة</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f2f2f2;
+    direction: rtl;
+}
+
+/* العنوان */
+.header {
+    background-color: #0b3c5d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 24px;
+}
+
+/* الكونتينر */
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* الفيديو + المعلومات */
+.main-section {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* الفيديو */
+.video-box {
+    width: 50%;
+}
+
+.video-box video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* المعلومات */
+.info-box {
+    width: 50%;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* الصور */
+.images {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.images img {
+    width: 32%;
+    border-radius: 10px;
+}
+
+/* السوشيال */
+.social {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.social a {
+    margin: 10px;
+    text-decoration: none;
+    color: #0b3c5d;
+    font-weight: bold;
+}
+
+/* زر الرجوع */
+.back {
+    text-align: center;
+    margin: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+أهرامات الجيزة
+</div>
+
+<div class="container">
+
+<!-- الفيديو + المعلومات -->
+<div class="main-section">
+
+    <!-- الفيديو -->
+    <div class="video-box">
+        <video controls>
+            <source src="pyramids.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <!-- المعلومات -->
+    <div class="info-box">
+        <h2>أهرامات الجيزة</h2>
+        <p>
+        تعد من أشهر المعالم السياحية في مصر ومن عجائب الدنيا السبع،
+        وتقع في محافظة الجيزة.
+        </p>
+
+        <p>📍 الموقع: الجيزة - مصر</p>
+        <p>📅 تاريخ البناء: 2500 ق.م</p>
+        <p>🕒 مواعيد الزيارة: 8 صباحًا - 5 مساءً</p>
+    </div>
+
+</div>
+<!-- الخريطة -->
+<div class="section">
+    <h2>الموقع على الخريطة</h2>
+    <iframe 
+        src="https://www.google.com/maps?q=Giza+Pyramids&output=embed"
+        width="100%" height="300" style="border:0; border-radius:10px;">
+    </iframe>
+</div>
+
+
+<!-- الصور -->
+<div class="images">
+    <img src="p1.jpg">
+    <img src="p2.jpg">
+    <img src="p3.jpg">
+</div>
+
+<!-- السوشيال -->
+<div class="social">
+    <p>تابعنا:</p>
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">YouTube</a>
+</div>
+
+<!-- رجوع -->
+<div class="back">
+    <a href="index.html">⬅ رجوع للرئيسية</a>
+</div>
+
+</div>
+
+</body>
+</html>
